@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Niklas Widmann&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 114, Total Commits  (last year) : 1513, Total PRs: 495, Total Issues: 341, Contributed to (last year): 54</desc>
+        <desc id="descId">Total Stars Earned: 114, Total Commits  (last year) : 1516, Total PRs: 495, Total Issues: 341, Contributed to (last year): 54</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 32.86693254845641;
+        stroke-dashoffset: 32.86170308834598;
       }
     }
   
